@@ -1,0 +1,5 @@
+{
+  "name": "Planimetro Montecarlo",
+  "description": "Herramienta de medición de planos en PDF e imágenes con auto-escala asistida por OCR e inteligencia geométrica, snapping, flood-fill y simulación de Montecarlo.",
+  "requestFramePermissions": []
+}
